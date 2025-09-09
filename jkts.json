@@ -5,7 +5,7 @@
     "sign"
   ],
   "alg": "RS256",
-  "kid": "evil",
+  "kid": "real",
   "n": "7oHCXscfhv5uaoOwuQfbDap4BbipQ35HPDsvwKn1TMMq-BeCWQ4nwuw6F_RaSgfnPK35gInOh7svj3Ay-3bMC1Nc41M_Z5XuorfI5dlxZjpukRJBWtyG56JMHZhWmBZBR96M0nyBcD2mVcZQqd9XsY7LzQkHJqqtaHHDDcpqlZGe0jhpeFXiOXV0eT7BboyeSp2-WrHIC0949ngCGjdE5Ye7uYu-sjfJ2rv8bM2qwb9rqrp8zQ1QXJSrpW8AZLdzoR9RvBh81eFAm7ZDYwB3h9pcTp3FuhgYQmSU6lxZ7uUhkxxBYyXi23kbJo71LFoyiWDnkf8zmZQEtOEuhrDgPQ",
   "e": "AQAB"
 }
